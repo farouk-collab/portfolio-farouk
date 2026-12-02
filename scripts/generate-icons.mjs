@@ -33,5 +33,5 @@ await writeFile(
 const css = Object.entries(colors)
   .map(([slug, color]) => `.brand-${slug}{--brand:${color}}`)
   .join("\n");
-await writeFile(path.join(outDir, "brand-colors.css"), `${css}\n`);
+await writeFile(path.join(outDir, "brand-colors.css"), `@layer components {\n${css}\n}\n`);
 console.log(`Sprite généré : ${symbols.length} logos`);

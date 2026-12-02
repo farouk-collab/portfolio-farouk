@@ -67,19 +67,33 @@ jobs:
       - name: Tests end-to-end (parcours, accessibilité axe, aucune requête tierce)
         run: npm run test:e2e
 
+      - name: Régression visuelle (image Docker Playwright, références versionnées)
+        run: node scripts/visual-docker.mjs
+
       - name: Lighthouse CI (performance ≥ 95, accessibilité / bonnes pratiques / SEO = 100)
         run: npx lhci autorun
 
-      - name: Rapports en cas d'échec
+      - name: Scores Lighthouse mesurés (résumé du run)
+        if: always() && hashFiles('.lighthouseci/manifest.json') != ''
+        run: node scripts/lighthouse-summary.mjs >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Rapports Lighthouse (HTML complets)
+        if: always() && hashFiles('.lighthouseci/manifest.json') != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: rapports-lighthouse
+          path: .lighthouseci
+          retention-days: 90
+
+      - name: Rapports Playwright en cas d'échec
         if: failure()
         uses: actions/upload-artifact@v4
         with:
-          name: rapports-tests
+          name: rapports-playwright
           path: |
             playwright-report
             test-results
-            .lighthouseci
-          retention-days: 7
+          retention-days: 14
 
   docker:
     name: Image Docker

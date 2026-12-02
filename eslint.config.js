@@ -29,7 +29,7 @@ export default defineConfig([
   },
   {
     // Playwright : le code de page.evaluate s'exécute dans le navigateur ; les hooks exigent `({}, testInfo)`.
-    files: ["tests/e2e/**/*.js"],
+    files: ["tests/e2e/**/*.js", "tests/visual/**/*.js"],
     languageOptions: { globals: { ...globals.node, ...globals.browser } },
     rules: { "no-empty-pattern": "off" },
   },
