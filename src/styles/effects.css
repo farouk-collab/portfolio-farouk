@@ -1,0 +1,174 @@
+/*
+ * Effets visuels. Règles communes :
+ *  - uniquement transform / opacity animés en continu (compositeur, pas de recalcul de mise en page) ;
+ *  - aucun style en ligne (CSP stricte) : les valeurs dynamiques passent par des variables CSS posées en JS ;
+ *  - tout est neutralisé par « réduire les animations » (bloc en fin de fichier).
+ */
+
+/* ---------- Utilitaires réutilisables (acceptent les variantes Tailwind : hover:, md:…) ---------- */
+
+/* Grille de fond discrète, estompée vers le bas. */
+@utility bg-grid {
+  background-image:
+    linear-gradient(to right, rgb(148 163 184 / 0.07) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(148 163 184 / 0.07) 1px, transparent 1px);
+  background-size: 56px 56px;
+  mask-image: radial-gradient(ellipse 70% 55% at 50% 0%, #000 30%, transparent 100%);
+}
+
+/* Texte en dégradé avec reflet lent. */
+@utility text-gradient {
+  background: linear-gradient(
+    100deg,
+    var(--color-accent-200) 0%,
+    var(--color-accent-300) 25%,
+    var(--color-sky-glow) 50%,
+    var(--color-accent-300) 75%,
+    var(--color-accent-200) 100%
+  );
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: shimmer 8s linear infinite;
+}
+
+/* ---------- Composants visuels ---------- */
+@layer components {
+  /* Couleur de marque par défaut des pastilles de technos (les marques ont leur classe générée). */
+  .brand-default {
+    --brand: var(--color-accent-300);
+  }
+
+  /* Halo des cartes : position fournie par JS via --mx / --my. */
+  .spotlight-glow {
+    background: radial-gradient(380px circle at var(--mx, 50%) var(--my, 0%), rgb(94 234 212 / 0.09), transparent 65%);
+  }
+
+  /* Liseré lumineux qui tourne autour d'une carte. */
+  .border-beam::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    border-radius: inherit;
+    padding: 1px;
+    pointer-events: none;
+    background: conic-gradient(
+      from var(--beam-angle),
+      transparent 0deg 250deg,
+      rgb(94 234 212 / 0.85) 300deg,
+      rgb(125 211 252 / 0.9) 330deg,
+      transparent 360deg
+    );
+    -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+    mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    animation: beam 7s linear infinite;
+  }
+
+  /* Barre de progression de lecture, pilotée par le défilement (sans JavaScript). */
+  .scroll-progress {
+    display: none;
+  }
+
+  @supports (animation-timeline: scroll()) {
+    .scroll-progress {
+      display: block;
+      position: fixed;
+      inset: 0 0 auto;
+      z-index: 70;
+      height: 2px;
+      transform-origin: 0 50%;
+      background: linear-gradient(90deg, var(--color-accent-300), var(--color-sky-glow));
+      animation: progress linear both;
+      animation-timeline: scroll(root);
+    }
+  }
+
+  /* Paquet de données qui parcourt la pipeline du hero. */
+  .pipeline-packet {
+    animation: packet 5.6s var(--ease-in-out-soft) infinite;
+    will-change: transform, opacity;
+  }
+
+  .terminal-caret {
+    animation: caret 1s steps(1) infinite;
+  }
+
+  .marquee-track {
+    animation: marquee 45s linear infinite;
+  }
+
+  /* Cartes de projets : animation uniquement lors d'un changement de filtre. */
+  .filtering .card-enter {
+    animation: card-enter 0.35s var(--ease-out-expo);
+  }
+
+  /* Palette de commandes (<dialog>). */
+  .palette::backdrop {
+    background: rgb(5 7 12 / 0.7);
+    backdrop-filter: blur(4px);
+  }
+
+  .palette[open] {
+    animation: palette-in 0.18s var(--ease-out-expo);
+  }
+
+  /* « Réduire les animations » : effets décoratifs coupés (complète la règle globale de base.css). */
+  @media (prefers-reduced-motion: reduce) {
+    .marquee-track,
+    .text-gradient,
+    .border-beam::after {
+      animation: none !important;
+    }
+
+    .pipeline-packet {
+      display: none;
+    }
+  }
+}
+
+/* ---------- Animations ---------- */
+@property --beam-angle {
+  syntax: "<angle>";
+  initial-value: 0deg;
+  inherits: false;
+}
+
+@keyframes shimmer {
+  to { background-position: -200% center; }
+}
+
+@keyframes beam {
+  to { --beam-angle: 360deg; }
+}
+
+@keyframes progress {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+
+@keyframes packet {
+  0% { transform: translateY(0); opacity: 0; }
+  8% { opacity: 1; }
+  92% { opacity: 1; }
+  100% { transform: translateY(100%); opacity: 0; }
+}
+
+@keyframes caret {
+  50% { opacity: 0; }
+}
+
+@keyframes marquee {
+  to { transform: translateX(-100%); }
+}
+
+@keyframes card-enter {
+  from { opacity: 0; transform: translateY(8px); }
+}
+
+@keyframes palette-in {
+  from { opacity: 0; transform: translateY(-8px) scale(0.98); }
+}

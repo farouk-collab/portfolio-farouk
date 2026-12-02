@@ -161,7 +161,8 @@ export default function CommandPalette() {
         onClick={(e) => e.target === dialogRef.current && close()}
         className="palette m-auto mt-[12vh] w-[min(36rem,calc(100vw-2rem))] overflow-hidden rounded-2xl border border-white/10 bg-ink-900/95 p-0 text-slate-200 shadow-[0_40px_120px_-20px_rgb(0_0_0/0.8)] backdrop-blur-xl"
       >
-        <div className="flex items-center gap-3 border-b border-white/[0.07] px-4">
+        {/* Le focus du champ est signalé par la bordure inférieure (le contour global serait rogné par la boîte). */}
+        <div className="flex items-center gap-3 border-b border-white/[0.07] px-4 focus-within:border-accent-300/60">
           <Search size={17} className="shrink-0 text-slate-400" aria-hidden="true" />
           <input
             ref={inputRef}
@@ -177,7 +178,7 @@ export default function CommandPalette() {
             aria-expanded="true"
             aria-controls="palette-list"
             aria-activedescendant={results[active] ? `palette-item-${active}` : undefined}
-            className="h-14 w-full bg-transparent text-base text-white outline-none placeholder:text-slate-400"
+            className="h-14 w-full bg-transparent text-base text-white outline-none placeholder:text-slate-400 focus-visible:outline-none"
           />
           <kbd className="rounded-md border border-white/10 px-1.5 py-0.5 font-mono text-[0.7rem] text-slate-400">Esc</kbd>
         </div>
