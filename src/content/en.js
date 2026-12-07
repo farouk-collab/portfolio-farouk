@@ -226,7 +226,7 @@ export default {
       },
       {
         title: "Containerised",
-        text: "Multi-stage image: Node 22 build, then served by a non-root Nginx with the same security headers as production.",
+        text: "Multi-stage image: Node 26 build, then served by a non-root Nginx with the same security headers as production.",
       },
       {
         title: "Performance",
