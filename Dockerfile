@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1
 
-# --- Étape 1 : build (Node 22, dépendances verrouillées) ---
+# --- Étape 1 : build (Node 26, dépendances verrouillées) ---
 FROM node:26.13-alpine AS build
 WORKDIR /app
 COPY package.json package-lock.json ./

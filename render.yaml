@@ -8,7 +8,7 @@ services:
     pullRequestPreviewsEnabled: false
     envVars:
       - key: NODE_VERSION
-        value: 22.20.0
+        value: 26.13.1
 
     # Anciennes URL du CV : redirigées vers la version actuelle.
     routes:

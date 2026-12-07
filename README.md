@@ -11,7 +11,7 @@ Site statique en React 19, Vite 8 et Tailwind CSS 4, pré-rendu au build et serv
 ## Démarrage
 
 ```bash
-nvm use            # Node 22 (voir .nvmrc) — un Node trop ancien est refusé avec un message explicite
+nvm use            # Node 26 (voir .nvmrc) — un Node trop ancien est refusé avec un message explicite
 npm ci
 npm run dev        # http://localhost:5173
 npm run check      # lint + build de production
@@ -87,7 +87,7 @@ Déploiement manuel de secours :
 `render deploys create srv-d7hb2mm7r5hc73boo5g0 --wait` (CLI Render).
 
 Le service Render est configuré dans le tableau de bord ; `render.yaml` documente cette configuration
-(build, Node 22, redirections, en-têtes).
+(build, Node 26, redirections, en-têtes).
 
 ## Docker
 
@@ -96,4 +96,4 @@ docker build -t portfolio-farouk .
 docker run --rm -p 8080:8080 portfolio-farouk   # http://localhost:8080
 ```
 
-Image multi-stage : build Node 22, puis Nginx non-root (port 8080) avec les mêmes en-têtes qu'en production.
+Image multi-stage : build Node 26, puis Nginx non-root (port 8080) avec les mêmes en-têtes qu'en production.
