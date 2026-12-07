@@ -18,8 +18,8 @@ export default function TerminalTicker() {
   useEffect(() => {
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return undefined;
     const command = COMMANDS[index];
-    let delay = 45;
-    let next = () => {};
+    let delay;
+    let next;
 
     if (phase === "hold") {
       delay = 2200;
