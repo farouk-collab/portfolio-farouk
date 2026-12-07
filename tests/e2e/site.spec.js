@@ -1,4 +1,4 @@
-import { expect, test } from "@playwright/test";
+import { expect, test } from "./fixtures.js";
 import AxeBuilder from "@axe-core/playwright";
 
 const pages = [
@@ -6,21 +6,7 @@ const pages = [
   { path: "/en/", lang: "en", tagline: "Reliable data", cv: "/cv/ayinde-farouk-salami-cv-en.pdf", phone: "+33 7 49 09 39 72" },
 ];
 
-// Échoue sur toute erreur console (dont les erreurs d'hydratation) et toute requête vers un autre domaine.
-test.beforeEach(async ({ page, baseURL }, testInfo) => {
-  const origin = new URL(baseURL).origin;
-  testInfo.errors = [];
-  page.on("console", (msg) => msg.type() === "error" && testInfo.errors.push(`console: ${msg.text()}`));
-  page.on("pageerror", (err) => testInfo.errors.push(`pageerror: ${err.message}`));
-  page.on("request", (req) => {
-    const url = req.url();
-    if (/^https?:/.test(url) && new URL(url).origin !== origin) testInfo.errors.push(`requête tierce : ${url}`);
-  });
-});
-
-test.afterEach(async ({}, testInfo) => {
-  expect(testInfo.errors, testInfo.errors.join("\n")).toEqual([]);
-});
+// Garde-fous (erreurs console, requêtes tierces) : fixture automatique dans fixtures.js.
 
 for (const p of pages) {
   test.describe(`page ${p.lang}`, () => {
