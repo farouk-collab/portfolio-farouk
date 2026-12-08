@@ -1,0 +1,7 @@
+# Politique de divulgation responsable — https://portfolio-farouk.onrender.com
+# Format : RFC 9116 (https://www.rfc-editor.org/rfc/rfc9116)
+Contact: mailto:farouksalami47@gmail.com
+Contact: https://github.com/farouk-collab/portfolio-farouk/security/advisories/new
+Expires: 2027-12-08T00:00:00.000Z
+Preferred-Languages: fr, en
+Canonical: https://portfolio-farouk.onrender.com/.well-known/security.txt
