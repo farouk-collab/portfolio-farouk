@@ -45,6 +45,11 @@
     "tailwindcss": "^4.3.5",
     "vite": "^8.4.1"
   },
+  "overrides": {
+    "@lhci/cli": {
+      "chrome-launcher": "^1.2.3"
+    }
+  },
   "engines": {
     "node": ">=20.19"
   },
