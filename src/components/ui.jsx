@@ -115,7 +115,7 @@ export function Marquee({ children, label }) {
 export function ButtonLink({ href, children, variant = "primary", className = "", ...props }) {
   const variants = {
     primary:
-      "bg-accent-300 text-ink-950 hover:bg-accent-200 shadow-[0_10px_30px_-10px_rgb(94_234_212/0.6)]",
+      "bg-accent-300 text-ink-fixed hover:bg-accent-200 shadow-[0_10px_30px_-10px_rgb(94_234_212/0.6)]",
     secondary: "border border-white/12 bg-white/[0.04] text-white hover:border-white/25 hover:bg-white/[0.08]",
   };
   return (

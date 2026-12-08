@@ -18,7 +18,7 @@ function Page() {
     <>
       <a
         href="#contenu"
-        className="sr-only z-[60] rounded-full bg-accent-300 px-5 py-3 font-semibold text-ink-950 focus:not-sr-only focus:fixed focus:left-4 focus:top-4"
+        className="sr-only z-[60] rounded-full bg-accent-300 px-5 py-3 font-semibold text-ink-fixed focus:not-sr-only focus:fixed focus:left-4 focus:top-4"
       >
         {t.ui.skip}
       </a>

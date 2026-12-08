@@ -39,7 +39,7 @@ function VideoPreview({ title, media }) {
           />
           <span className="absolute inset-0 bg-gradient-to-t from-ink-950/80 via-ink-950/10 to-transparent" />
           <span className="absolute bottom-4 left-4 inline-flex items-center gap-2.5 rounded-full border border-white/15 bg-ink-950/70 py-1.5 pl-1.5 pr-4 text-sm font-medium text-white backdrop-blur-md transition-colors group-hover/video:border-accent-300/50">
-            <span className="grid h-7 w-7 place-items-center rounded-full bg-accent-300 text-ink-950">
+            <span className="grid h-7 w-7 place-items-center rounded-full bg-accent-300 text-ink-fixed">
               <Play size={13} fill="currentColor" aria-hidden="true" />
             </span>
             {t.projects.demo} · {media.duration}
