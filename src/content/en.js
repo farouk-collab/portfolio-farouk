@@ -19,6 +19,7 @@ export default {
     roleShort: "Data Engineer / MLOps",
     newTab: "(opens in a new tab)",
     backToTop: "Back to top",
+    theme: { toLight: "Switch to light theme", toDark: "Switch to dark theme" },
     footer: "Designed and built by me with React, Vite and Tailwind CSS.",
     lang: { href: "/", short: "FR", label: "Lire cette page en français", hreflang: "fr" },
   },

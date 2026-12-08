@@ -3,6 +3,7 @@ import { Download, Menu, X } from "lucide-react";
 import { useContent } from "../content";
 import { person, sectionIds } from "../content/shared";
 import CommandPalette from "./CommandPalette";
+import ThemeToggle from "./ThemeToggle";
 
 export default function Header() {
   const t = useContent();
@@ -78,6 +79,7 @@ export default function Header() {
 
         <div className="flex items-center gap-2">
           <CommandPalette />
+          <ThemeToggle />
           <a
             href={t.ui.lang.href}
             hrefLang={t.ui.lang.hreflang}

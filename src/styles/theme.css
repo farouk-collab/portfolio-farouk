@@ -9,6 +9,9 @@
   --color-ink-850: #0c111d;
   --color-ink-800: #121a2b;
 
+  /* Texte foncé posé sur un aplat menthe (boutons, badges) : constant dans les deux thèmes. */
+  --color-ink-fixed: #05070c;
+
   --color-accent-200: #99f6e4;
   --color-accent-300: #5eead4;
   --color-accent-400: #2dd4bf;
