@@ -28,6 +28,11 @@ export default defineConfig([
     languageOptions: { ecmaVersion: "latest", sourceType: "module", globals: globals.node },
   },
   {
+    // Générateur d'images OG : le code de page.evaluate s'exécute dans le navigateur (Playwright).
+    files: ["scripts/generate-og.mjs"],
+    languageOptions: { globals: { ...globals.node, ...globals.browser } },
+  },
+  {
     // Playwright : le code de page.evaluate s'exécute dans le navigateur ; les hooks exigent `({}, testInfo)`.
     files: ["tests/e2e/**/*.js", "tests/visual/**/*.js"],
     languageOptions: { globals: { ...globals.node, ...globals.browser } },

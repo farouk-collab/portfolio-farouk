@@ -20,6 +20,7 @@ npm run test:e2e   # tests end-to-end Playwright + audit axe (sur dist/, avec la
 npm run test:visual # régression visuelle dans l'image Docker Playwright (+ --update-snapshots)
 npm run lighthouse # Lighthouse CI avec seuils bloquants
 npm run preview    # sert dist/ en local
+npm run og         # régénère les images Open Graph (public/og-image*.png), une par langue
 ```
 
 ## Architecture
@@ -39,7 +40,8 @@ src/
 └── main.jsx               # hydratation côté client
 scripts/
 ├── generate-icons.mjs     # génère le sprite SVG des logos (prebuild / predev)
-└── prerender.mjs          # injecte le HTML pré-rendu, la CSS critique et les preloads de polices
+├── generate-og.mjs        # génère les images Open Graph FR/EN depuis le contenu (Playwright, npm run og)
+└── prerender.mjs          # injecte le HTML pré-rendu, la CSS critique, les preloads et l'image OG par langue
 ```
 
 **Mettre à jour le contenu** : textes dans `src/content/fr.js` et `src/content/en.js`, données communes dans `src/content/shared.js`.

@@ -55,6 +55,8 @@ for (const content of Object.values(locales)) {
   html = setMeta(html, "property", "og:description", meta.ogDescription);
   html = setMeta(html, "property", "og:url", url);
   html = setMeta(html, "property", "og:locale", meta.ogLocale);
+  html = setMeta(html, "property", "og:image", `${SITE}${meta.ogImage}`);
+  html = setMeta(html, "property", "og:image:alt", meta.title);
 
   const outDir = path.join(dist, meta.path);
   await mkdir(outDir, { recursive: true });

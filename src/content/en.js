@@ -8,6 +8,7 @@ export default {
       "Portfolio of Ayinde Farouk Salami, MSc AI & Data student at SUPINFO (Paris). Looking for a Data Engineer / MLOps apprenticeship: data pipelines (Airflow, dbt, Kafka), machine learning in production, Docker, Kubernetes, CI/CD.",
     ogDescription:
       "MSc AI & Data at SUPINFO. Reliable data pipelines, models in production, solid backend & DevOps foundation. Available now for an apprenticeship.",
+    ogImage: "/og-image-en.png",
   },
   ui: {
     skip: "Skip to content",

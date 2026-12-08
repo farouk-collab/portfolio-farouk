@@ -8,6 +8,7 @@ export default {
       "Portfolio d'Ayinde Farouk Salami, étudiant en Master IA & Data à SUPINFO. Recherche une alternance Data Engineer / MLOps : pipelines de données (Airflow, dbt, Kafka), machine learning en production, Docker, Kubernetes, CI/CD.",
     ogDescription:
       "Master IA & Data à SUPINFO. Pipelines de données fiables, modèles en production, socle backend & DevOps. Disponible immédiatement en alternance.",
+    ogImage: "/og-image.png",
   },
   ui: {
     skip: "Aller au contenu",
