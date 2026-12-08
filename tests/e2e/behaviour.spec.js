@@ -100,7 +100,7 @@ test.describe("interactions", () => {
     const page = await context.newPage();
     await page.goto("/");
     await expect(page.locator("#contact-title")).toBeVisible();
-    await expect(page.locator("#projets article")).toHaveCount(7);
+    await expect(page.locator("#projets article")).toHaveCount(8);
     await context.close();
   });
 });

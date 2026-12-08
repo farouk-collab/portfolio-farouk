@@ -123,9 +123,20 @@ export default {
     source: "Code source",
     allRepos: "Tous mes dépôts sur GitHub",
     demo: "Démo",
+    liveDemo: "Démo temps réel",
+    shotAlt: (title) => `Tableau de bord temps réel de ${title} : prix live, bougies et indicateurs`,
     playVideo: (title) => `Lire la vidéo de démonstration de ${title} — `,
     videoAria: (title) => `Démonstration vidéo de ${title}`,
     items: {
+      crypto: {
+        subtitle: "Pipeline temps réel de bout en bout, conteneurisé et déployé sur Kubernetes",
+        points: [
+          "Ingestion temps réel Binance → Kafka → TimescaleDB (idempotente), puis transformations dbt testées (OHLCV, indicateurs, flux d'ordres).",
+          "Pipeline MLOps avec MLflow (split temporel sans fuite, comparaison à une référence) — résultat évalué honnêtement, sans promesse de gain.",
+          "API FastAPI (REST + WebSocket live + métriques Prometheus), dashboard React, monitoring Grafana, orchestration Airflow.",
+          "Entièrement conteneurisé, déployé sur Kubernetes (kustomize) et validé par CI GitHub Actions.",
+        ],
+      },
       supcontent: {
         subtitle: "Plateforme musicale sociale — API REST en production",
         points: [
