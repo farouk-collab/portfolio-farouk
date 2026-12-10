@@ -37,7 +37,7 @@ export const pillarMeta = [
 ];
 
 export const experienceMeta = [
-  { company: "Bowo", period: "06/2026 – 08/2026", location: "Paris", stack: ["Python", "Django", "API REST", "Git", "Bitbucket"] },
+  { company: "Bowo", period: "06/2026 – 09/2026", location: "Paris", stack: ["Python", "Django", "PostgreSQL", "Vue.js", "Nuxt", "Git", "Bitbucket"] },
   {
     company: "Studelecta",
     period: "01/2026 – 06/2026",

@@ -69,7 +69,7 @@ export default {
     eyebrow: "Profil",
     title: "Un ingénieur data qui pense déjà comme un ops.",
     summary:
-      "Étudiant en Master IA & Data à SUPINFO (spécialisations Intelligence Artificielle et Ingénierie Data), titulaire d'un Bachelor DevOps. J'ai travaillé en développement backend chez Bowo (Python / Django, API REST) puis en full-stack & DevOps chez Studelecta. Mon objectif : construire des pipelines de données fiables et déployer des modèles en production.",
+      "Étudiant en Master IA & Data à SUPINFO (spécialisations Intelligence Artificielle et Ingénierie Data), titulaire d'un Bachelor DevOps. J'ai travaillé en développement web chez Bowo (Django / PostgreSQL, Vue.js) puis en full-stack & DevOps chez Studelecta. Mon objectif : construire des pipelines de données fiables et déployer des modèles en production.",
     pillars: [
       {
         title: "Pipelines de données",
@@ -90,11 +90,11 @@ export default {
     title: "Du code en production, en équipe, en conditions réelles.",
     items: [
       {
-        role: "Stagiaire Développeur Backend",
+        role: "Stagiaire Développeur Web (Django / Vue.js)",
         points: [
-          "Développement, maintenance et optimisation du backend Python / Django et de ses API REST (back-office et applications clientes).",
-          "Correction d'anomalies, amélioration des performances et migrations de base de données Django.",
-          "Travail en équipe Agile via Git / Bitbucket, Slack et Gather.",
+          "Évolutions et corrections d'une plateforme SaaS hôtelière en production (1 300+ hôtels) : 18 tickets sur 3 dépôts (Django / PostgreSQL, Vue.js / Nuxt, PWA).",
+          "Fonctionnalités de bout en bout, du modèle Django à l'interface : filtres par segment de clients, dashboards configurables, notifications.",
+          "Livraison sans régression : tests Django, Ruff / ESLint, pull requests Bitbucket avec code review et CI, résolution de conflits.",
         ],
       },
       {
