@@ -28,8 +28,8 @@ export default defineConfig([
     languageOptions: { ecmaVersion: "latest", sourceType: "module", globals: globals.node },
   },
   {
-    // Générateur d'images OG : le code de page.evaluate s'exécute dans le navigateur (Playwright).
-    files: ["scripts/generate-og.mjs"],
+    // Générateurs (images OG, CV) : le code de page.evaluate s'exécute dans le navigateur (Playwright).
+    files: ["scripts/generate-og.mjs", "scripts/generate-cv.mjs"],
     languageOptions: { globals: { ...globals.node, ...globals.browser } },
   },
   {
