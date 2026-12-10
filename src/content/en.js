@@ -69,7 +69,7 @@ export default {
     eyebrow: "Profile",
     title: "A data engineer who already thinks like an ops engineer.",
     summary:
-      "MSc AI & Data student at SUPINFO (Artificial Intelligence and Data Engineering tracks), with a Bachelor's degree in DevOps. I worked as a backend developer at Bowo (Python / Django, REST APIs) and as a full-stack & DevOps developer at Studelecta. My goal: build reliable data pipelines and deploy models to production.",
+      "MSc AI & Data student at SUPINFO (Artificial Intelligence and Data Engineering tracks), with a Bachelor's degree in DevOps. I worked as a web developer at Bowo (Django / PostgreSQL, Vue.js) and as a full-stack & DevOps developer at Studelecta. My goal: build reliable data pipelines and deploy models to production.",
     pillars: [
       {
         title: "Data pipelines",
@@ -90,11 +90,11 @@ export default {
     title: "Code in production, in a team, in real conditions.",
     items: [
       {
-        role: "Backend Developer Intern",
+        role: "Web Developer Intern (Django / Vue.js)",
         points: [
-          "Built, maintained and optimised the Python / Django backend and its REST APIs (back office and client apps).",
-          "Fixed bugs, improved performance and ran Django database migrations.",
-          "Worked in an Agile team with Git / Bitbucket, Slack and Gather.",
+          "Features and fixes on a hotel SaaS platform in production (1,300+ hotels): 18 tickets in 3 repos (Django / PostgreSQL, Vue.js / Nuxt, PWA).",
+          "End-to-end features from Django models to the UI: customer-segment filters, configurable dashboards, notifications.",
+          "Regression-free delivery: Django tests, Ruff / ESLint, Bitbucket pull requests with code review and CI, conflict resolution.",
         ],
       },
       {
