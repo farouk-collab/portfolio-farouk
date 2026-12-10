@@ -48,6 +48,14 @@ export const experienceMeta = [
 ];
 
 export const projectMeta = {
+  crypto: {
+    category: "data",
+    featured: true,
+    title: "Crypto Platform",
+    period: "12/2026",
+    stack: ["Kafka", "TimescaleDB", "dbt", "Airflow", "MLflow", "FastAPI", "Docker", "Kubernetes"],
+    repo: "https://github.com/farouk-collab/crypto-platform",
+  },
   supcontent: {
     category: "backend",
     featured: true,
@@ -77,7 +85,7 @@ export const projectMeta = {
   },
 };
 
-export const projectOrder = ["supcontent", "sante", "ventes", "infra", "distribuee", "peps", "hotel"];
+export const projectOrder = ["crypto", "supcontent", "sante", "ventes", "infra", "distribuee", "peps", "hotel"];
 export const categoryIds = ["all", "data", "backend", "infra", "web"];
 
 export const skillItems = [

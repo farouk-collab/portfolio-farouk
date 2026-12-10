@@ -47,12 +47,12 @@ for (const p of pages) {
 test("le filtre des projets affiche la bonne catégorie", async ({ page }) => {
   await page.goto("/");
   const projects = page.locator("#projets article");
-  await expect(projects).toHaveCount(7);
+  await expect(projects).toHaveCount(8);
   await page.getByRole("button", { name: /^Data & IA/ }).click();
-  await expect(projects).toHaveCount(2);
+  await expect(projects).toHaveCount(3);
   await expect(page.getByRole("button", { name: /^Data & IA/ })).toHaveAttribute("aria-pressed", "true");
   await page.getByRole("button", { name: /^Tous/ }).click();
-  await expect(projects).toHaveCount(7);
+  await expect(projects).toHaveCount(8);
 });
 
 test("la vidéo n'est chargée qu'au clic", async ({ page }) => {
