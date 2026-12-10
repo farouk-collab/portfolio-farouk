@@ -122,8 +122,6 @@ export default {
     source: "Source code",
     allRepos: "All my repositories on GitHub",
     demo: "Demo",
-    liveDemo: "Real-time demo",
-    shotAlt: (title) => `${title} real-time dashboard: live prices, candlesticks and indicators`,
     playVideo: (title) => `Play the ${title} demo video — `,
     videoAria: (title) => `${title} demo video`,
     items: {
@@ -132,7 +130,7 @@ export default {
         points: [
           "Real-time ingestion Binance → Kafka → TimescaleDB (idempotent), then tested dbt transformations (OHLCV, indicators, order flow).",
           "MLOps pipeline with MLflow (leak-free time split, baseline comparison) — honestly evaluated, with no promise of returns.",
-          "FastAPI service (REST + live WebSocket + Prometheus metrics), React dashboard, Grafana monitoring, Airflow orchestration.",
+          "FastAPI service (REST + live WebSocket + Prometheus metrics) and a 5-screen React app (market, order flow, API explorer, system health), Grafana monitoring, Airflow orchestration.",
           "Fully containerized, deployed on Kubernetes (kustomize) and validated by GitHub Actions CI.",
         ],
       },

@@ -50,31 +50,6 @@ function VideoPreview({ title, media }) {
   );
 }
 
-// Capture fixe d'une démo (ex. dashboard temps réel) — pas de vidéo à télécharger.
-function ImagePreview({ media, alt, label }) {
-  return (
-    <div className="relative aspect-video overflow-hidden rounded-xl border border-white/[0.06] bg-ink-900">
-      <img
-        src={media.image}
-        alt={alt}
-        width="1440"
-        height="810"
-        loading="lazy"
-        decoding="async"
-        className="h-full w-full object-cover object-top"
-      />
-      <span className="absolute inset-0 bg-gradient-to-t from-ink-950/50 via-transparent to-transparent" />
-      <span className="absolute bottom-4 left-4 inline-flex items-center gap-2 rounded-full border border-white/15 bg-ink-950/70 px-3 py-1.5 text-sm font-medium text-white backdrop-blur-md">
-        <span className="relative grid h-2 w-2 place-items-center">
-          <span className="absolute h-2 w-2 animate-ping rounded-full bg-accent-300/70" />
-          <span className="h-2 w-2 rounded-full bg-accent-300" />
-        </span>
-        {label}
-      </span>
-    </div>
-  );
-}
-
 function ProjectCard({ project }) {
   const t = useContent();
   const featured = Boolean(project.featured);
@@ -90,15 +65,7 @@ function ProjectCard({ project }) {
       >
         {project.media ? (
           <div className={featured ? "" : "mb-6"}>
-            {project.media.video ? (
-              <VideoPreview title={project.title} media={project.media} />
-            ) : (
-              <ImagePreview
-                media={project.media}
-                alt={t.projects.shotAlt(project.title)}
-                label={t.projects.liveDemo}
-              />
-            )}
+            <VideoPreview title={project.title} media={project.media} />
           </div>
         ) : null}
 
