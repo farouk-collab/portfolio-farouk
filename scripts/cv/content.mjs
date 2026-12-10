@@ -34,22 +34,22 @@ export const fr = {
     languages: "Langues",
   },
   profile:
-    "Étudiant en Master IA & Data (spécialisations Intelligence Artificielle et Ingénierie Data) à SUPINFO, titulaire d'un Bachelor en DevOps. Expérience en développement backend chez Bowo (Python/Django, API REST) et en full-stack & DevOps chez Studelecta. Conception d'une plateforme de données temps réel de bout en bout (streaming, dbt, MLOps, Kubernetes). Je recherche une alternance Data Engineer / MLOps pour construire des pipelines de données fiables et déployer des modèles en production.",
+    "Étudiant en Master IA & Data (spécialisations Intelligence Artificielle et Ingénierie Data) à SUPINFO, titulaire d'un Bachelor en DevOps. Expérience en développement web chez Bowo (Django / PostgreSQL, Vue.js) et en full-stack & DevOps chez Studelecta. Conception d'une plateforme de données temps réel de bout en bout (streaming, dbt, MLOps, Kubernetes). Je recherche une alternance Data Engineer / MLOps pour construire des pipelines de données fiables et déployer des modèles en production.",
   skills: [
     ["Data & IA", "Python, pandas, Scikit-Learn, MLflow, SQL, PostgreSQL, TimescaleDB, MongoDB, Redis, Power BI, Metabase"],
     ["Pipelines & Big Data", "ETL / ELT, Airflow, Dagster, dbt, Kafka, Flink, Hadoop"],
     ["DevOps & Cloud", "Docker, Kubernetes, Git, GitHub Actions, CI/CD, Prometheus, Grafana, Linux, Bash, AWS, Render, Vercel"],
-    ["Développement", "Python, FastAPI, Django, Node.js, TypeScript, React, API REST, WebSocket, JWT, OAuth2"],
+    ["Développement", "Python, FastAPI, Django, Node.js, TypeScript, React, Vue.js / Nuxt, API REST, WebSocket, JWT, OAuth2"],
     ["Systèmes & Sécurité", "Proxmox, Nginx, Wireshark, Nmap"],
     ["Outils & méthodes", "Jira, Postman, Bitbucket, Slack, Agile Scrum"],
   ],
   experience: [
     {
-      title: "Stagiaire Développeur Backend", org: "Bowo", date: "06/2026 - 08/2026",
+      title: "Stagiaire Développeur Web (Django / Vue.js)", org: "Bowo, Paris", date: "06/2026 - 09/2026",
       bullets: [
-        "Développé, maintenu et optimisé le backend Python / Django et ses API REST (back-office, applications clientes)",
-        "Corrigé des anomalies, amélioré les performances, réalisé des migrations de base de données (Django)",
-        "Travaillé en équipe Agile via Git / Bitbucket, Slack et Gather",
+        "Plateforme SaaS hôtelière en production (1 300+ hôtels) : 18 tickets sur 3 dépôts (Django / PostgreSQL, Vue.js / Nuxt, PWA)",
+        "Fonctionnalités de bout en bout, du modèle Django à l'interface : filtres par segment, dashboards configurables, notifications",
+        "Livraison sans régression : tests Django, Ruff / ESLint, pull requests Bitbucket avec code review et CI, résolution de conflits",
       ],
     },
     {
@@ -124,22 +124,22 @@ export const en = {
     languages: "Languages",
   },
   profile:
-    "Master's student in AI & Data (AI and Data Engineering tracks) at SUPINFO, with a Bachelor's degree in DevOps. Backend experience at Bowo (Python/Django, REST APIs) and full-stack & DevOps experience at Studelecta. Built an end-to-end real-time data platform (streaming, dbt, MLOps, Kubernetes). Seeking a Data Engineer / MLOps apprenticeship to build reliable data pipelines and deploy models to production.",
+    "Master's student in AI & Data (AI and Data Engineering tracks) at SUPINFO, with a Bachelor's degree in DevOps. Web development experience at Bowo (Django / PostgreSQL, Vue.js) and full-stack & DevOps experience at Studelecta. Built an end-to-end real-time data platform (streaming, dbt, MLOps, Kubernetes). Seeking a Data Engineer / MLOps apprenticeship to build reliable data pipelines and deploy models to production.",
   skills: [
     ["Data & AI", "Python, pandas, Scikit-Learn, MLflow, SQL, PostgreSQL, TimescaleDB, MongoDB, Redis, Power BI, Metabase"],
     ["Pipelines & Big Data", "ETL / ELT, Airflow, Dagster, dbt, Kafka, Flink, Hadoop"],
     ["DevOps & Cloud", "Docker, Kubernetes, Git, GitHub Actions, CI/CD, Prometheus, Grafana, Linux, Bash, AWS, Render, Vercel"],
-    ["Development", "Python, FastAPI, Django, Node.js, TypeScript, React, REST APIs, WebSocket, JWT, OAuth2"],
+    ["Development", "Python, FastAPI, Django, Node.js, TypeScript, React, Vue.js / Nuxt, REST APIs, WebSocket, JWT, OAuth2"],
     ["Systems & Security", "Proxmox, Nginx, Wireshark, Nmap"],
     ["Tools & methods", "Jira, Postman, Bitbucket, Slack, Agile Scrum"],
   ],
   experience: [
     {
-      title: "Backend Developer Intern", org: "Bowo", date: "06/2026 - 08/2026",
+      title: "Web Developer Intern (Django / Vue.js)", org: "Bowo, Paris", date: "06/2026 - 09/2026",
       bullets: [
-        "Developed, maintained and optimized the Python / Django backend and its REST APIs (back-office, client applications)",
-        "Fixed bugs, improved performance and ran database migrations (Django)",
-        "Worked in an Agile team using Git / Bitbucket, Slack and Gather",
+        "Hotel SaaS platform in production (1,300+ hotels): 18 tickets in 3 repos (Django / PostgreSQL, Vue.js / Nuxt, PWA)",
+        "End-to-end features from Django models to the UI: customer-segment filters, configurable dashboards, notifications",
+        "Regression-free delivery: Django tests, Ruff / ESLint, Bitbucket pull requests with code review and CI, conflict resolution",
       ],
     },
     {
