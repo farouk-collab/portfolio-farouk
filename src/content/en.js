@@ -125,6 +125,15 @@ export default {
     playVideo: (title) => `Play the ${title} demo video — `,
     videoAria: (title) => `${title} demo video`,
     items: {
+      idf: {
+        subtitle: "Real-time Paris-region public transport data: delays, works, strikes, accidents",
+        points: [
+          "Train passages and disruptions (works, strikes, demonstrations, accidents) on the network's 46 real lines (IDFM GTFS): Kafka → TimescaleDB / MongoDB; Flink SQL detects interrupted lines in about 2 min without reading declared incidents.",
+          "Dagster batch (GTFS, weather, Parquet lake) and dbt (46 tests) measuring the impact of each disruption; scikit-learn delay model tracked in MLflow, promoted only if it beats the baseline, retrained by Airflow — honestly reported results.",
+          "FastAPI API (JWT, WebSocket, Redis cache), Node.js / TypeScript traveller alerts (GitHub OAuth2), React console, Nuxt app (PWA), Django back-office, Metabase / Power BI.",
+          "Production: Nginx HTTPS, Prometheus / Grafana, Kubernetes (Kustomize), Terraform AWS, Nmap security audit and packet capture, GitHub Actions CI.",
+        ],
+      },
       crypto: {
         subtitle: "End-to-end real-time pipeline, containerized and deployed on Kubernetes",
         points: [

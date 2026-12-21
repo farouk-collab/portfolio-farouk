@@ -30,6 +30,10 @@ for (const section of ["projets", "competences", "contact"]) {
     await ready(page, "/");
     const el = page.locator(`#${section}`);
     await el.scrollIntoViewIfNeeded();
+    // Les posters sont en chargement différé : on attend qu'ils soient décodés pour une capture stable.
+    await el.evaluate((node) =>
+      Promise.all([...node.querySelectorAll("img")].map((img) => { img.loading = "eager"; return img.decode().catch(() => {}); })),
+    );
     await expect(el).toHaveScreenshot(`section-${section}.png`);
   });
 }

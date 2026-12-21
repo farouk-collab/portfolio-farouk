@@ -14,6 +14,7 @@ const identity = {
 };
 
 const stack = "Python - SQL - pandas - Scikit-Learn - Airflow - dbt - Kafka - MLflow - FastAPI - Docker - Kubernetes - Git - CI/CD - AWS";
+const idfRepo = { label: "github.com/farouk-collab/idf-transit-platform", href: "https://github.com/farouk-collab/idf-transit-platform" };
 const cryptoRepo = { label: "github.com/farouk-collab/crypto-platform", href: "https://github.com/farouk-collab/crypto-platform" };
 
 export const fr = {
@@ -34,7 +35,7 @@ export const fr = {
     languages: "Langues",
   },
   profile:
-    "Étudiant en Master IA & Data (spécialisations Intelligence Artificielle et Ingénierie Data) à SUPINFO, titulaire d'un Bachelor en DevOps. Expérience en développement web chez Bowo (Django / PostgreSQL, Vue.js) et en full-stack & DevOps chez Studelecta. Conception d'une plateforme de données temps réel de bout en bout (streaming, dbt, MLOps, Kubernetes). Je recherche une alternance Data Engineer / MLOps pour construire des pipelines de données fiables et déployer des modèles en production.",
+    "Étudiant en Master IA & Data (spécialisations Intelligence Artificielle et Ingénierie Data) à SUPINFO, titulaire d'un Bachelor en DevOps. Expérience en développement web chez Bowo (Django / PostgreSQL, Vue.js) et en full-stack & DevOps chez Studelecta. Conception de deux plateformes de données temps réel (transports d'Île-de-France, crypto) : streaming, dbt, MLOps, Kubernetes. Je recherche une alternance Data Engineer / MLOps pour construire des pipelines fiables et déployer des modèles en production.",
   skills: [
     ["Data & IA", "Python, pandas, Scikit-Learn, MLflow, SQL, PostgreSQL, TimescaleDB, MongoDB, Redis, Power BI, Metabase"],
     ["Pipelines & Big Data", "ETL / ELT, Airflow, Dagster, dbt, Kafka, Flink, Hadoop"],
@@ -64,14 +65,22 @@ export const fr = {
   ],
   projects: [
     {
+      title: "Plateforme temps réel des transports d'Île-de-France",
+      org: "Kafka, Flink, dbt, MLflow, Kubernetes",
+      date: "12/2026",
+      link: idfRepo,
+      bullets: [
+        "Passages et perturbations (travaux, grèves, manifestations, accidents) sur 46 lignes réelles : Kafka, Flink SQL (interruptions détectées en ~2 min), Dagster, dbt (46 tests), modèle de retard MLflow / Airflow",
+        "API FastAPI (JWT, WebSocket, Redis), alertes Node.js / TypeScript (OAuth2), interfaces React, Nuxt, Django, BI Metabase / Power BI ; Nginx HTTPS, Prometheus / Grafana, Kubernetes, Terraform AWS, audit Nmap",
+      ],
+    },
+    {
       title: "Plateforme de données crypto en temps réel",
-      org: "Kafka, TimescaleDB, dbt, Airflow, MLflow, FastAPI, Kubernetes",
+      org: "Kafka, TimescaleDB, dbt, MLflow, Kubernetes",
       date: "12/2026",
       link: cryptoRepo,
       bullets: [
-        "Ingestion en streaming des trades Binance (WebSocket) vers Kafka puis TimescaleDB, écriture idempotente (dédoublonnage) ; historique rechargé par un DAG Airflow",
-        "Transformations dbt testées (OHLCV, indicateurs techniques, flux d'ordres) ; modèle ML suivi et versionné avec MLflow, évalué par un backtest honnête",
-        "API FastAPI (REST + WebSocket live), dashboard React à 5 écrans et monitoring Prometheus / Grafana ; déploiement Kubernetes (Kustomize) et CI GitHub Actions (lint, tests dbt, build des images)",
+        "Trades Binance en streaming (Kafka → TimescaleDB), dbt, MLflow, API FastAPI, dashboard React, Kubernetes et CI",
       ],
     },
     {
@@ -124,7 +133,7 @@ export const en = {
     languages: "Languages",
   },
   profile:
-    "Master's student in AI & Data (AI and Data Engineering tracks) at SUPINFO, with a Bachelor's degree in DevOps. Web development experience at Bowo (Django / PostgreSQL, Vue.js) and full-stack & DevOps experience at Studelecta. Built an end-to-end real-time data platform (streaming, dbt, MLOps, Kubernetes). Seeking a Data Engineer / MLOps apprenticeship to build reliable data pipelines and deploy models to production.",
+    "Master's student in AI & Data (AI and Data Engineering tracks) at SUPINFO, with a Bachelor's degree in DevOps. Web development experience at Bowo (Django / PostgreSQL, Vue.js) and full-stack & DevOps experience at Studelecta. Built two end-to-end real-time data platforms (Paris-region public transport, crypto): streaming, dbt, MLOps, Kubernetes. Seeking a Data Engineer / MLOps apprenticeship to build reliable data pipelines and deploy models to production.",
   skills: [
     ["Data & AI", "Python, pandas, Scikit-Learn, MLflow, SQL, PostgreSQL, TimescaleDB, MongoDB, Redis, Power BI, Metabase"],
     ["Pipelines & Big Data", "ETL / ELT, Airflow, Dagster, dbt, Kafka, Flink, Hadoop"],
@@ -154,14 +163,22 @@ export const en = {
   ],
   projects: [
     {
+      title: "Real-time Paris-region public transport platform",
+      org: "Kafka, Flink, dbt, MLflow, Kubernetes",
+      date: "12/2026",
+      link: idfRepo,
+      bullets: [
+        "Train passages and disruptions (works, strikes, demonstrations, accidents) on 46 real lines: Kafka, Flink SQL (interruptions detected in ~2 min), Dagster, dbt (46 tests), MLflow / Airflow delay model",
+        "FastAPI API (JWT, WebSocket, Redis), Node.js / TypeScript alerts (OAuth2), React, Nuxt and Django interfaces, Metabase / Power BI; Nginx HTTPS, Prometheus / Grafana, Kubernetes, Terraform AWS, Nmap audit",
+      ],
+    },
+    {
       title: "Real-time crypto data platform",
-      org: "Kafka, TimescaleDB, dbt, Airflow, MLflow, FastAPI, Kubernetes",
+      org: "Kafka, TimescaleDB, dbt, MLflow, Kubernetes",
       date: "12/2026",
       link: cryptoRepo,
       bullets: [
-        "Streaming ingestion of Binance trades (WebSocket) into Kafka then TimescaleDB, with idempotent writes (deduplication); history backfilled by an Airflow DAG",
-        "Tested dbt transformations (OHLCV, technical indicators, order flow); ML model tracked and versioned with MLflow, evaluated with an honest backtest",
-        "FastAPI API (REST + live WebSocket), 5-screen React dashboard and Prometheus / Grafana monitoring; deployed on Kubernetes (Kustomize) with GitHub Actions CI (lint, dbt tests, image builds)",
+        "Streaming Binance trades (Kafka → TimescaleDB), dbt, MLflow, FastAPI API, React dashboard, Kubernetes and CI",
       ],
     },
     {
