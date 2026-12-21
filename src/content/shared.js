@@ -48,6 +48,14 @@ export const experienceMeta = [
 ];
 
 export const projectMeta = {
+  idf: {
+    category: "data",
+    featured: true,
+    title: "IDF Transit Platform",
+    period: "12/2026",
+    stack: ["Kafka", "Flink", "Dagster", "dbt", "MLflow", "FastAPI", "Node.js", "React", "Kubernetes", "Terraform"],
+    repo: "https://github.com/farouk-collab/idf-transit-platform",
+  },
   crypto: {
     category: "data",
     featured: true,
@@ -85,7 +93,7 @@ export const projectMeta = {
   },
 };
 
-export const projectOrder = ["crypto", "supcontent", "sante", "ventes", "infra", "distribuee", "peps", "hotel"];
+export const projectOrder = ["idf", "crypto", "supcontent", "sante", "ventes", "infra", "distribuee", "peps", "hotel"];
 export const categoryIds = ["all", "data", "backend", "infra", "web"];
 
 export const skillItems = [
