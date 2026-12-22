@@ -11,7 +11,7 @@ import hotelVideo from "../assets/media/hotel-le-morphee.mp4";
 import hotelPoster from "../assets/media/hotel-le-morphee.webp";
 
 export const projectMedia = {
-  idf: { video: idfVideo, poster: idfPoster, duration: "1:23" },
+  idf: { video: idfVideo, poster: idfPoster, duration: "2:18" },
   crypto: { video: cryptoVideo, poster: cryptoPoster, duration: "1:17" },
   supcontent: { video: supcontentVideo, poster: supcontentPoster, duration: "2:41" },
   peps: { video: pepsVideo, poster: pepsPoster, duration: "1:32" },
