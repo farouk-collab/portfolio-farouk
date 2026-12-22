@@ -131,7 +131,7 @@ export default {
         points: [
           "Passages et perturbations (travaux, grèves, manifestations, accidents) sur les 46 lignes réelles du réseau (GTFS IDFM) : Kafka → TimescaleDB / MongoDB ; Flink SQL détecte les lignes interrompues en 2 min environ, sans lire les incidents déclarés.",
           "Batch Dagster (GTFS, météo, lac Parquet) et dbt (46 tests) mesurant l'impact de chaque perturbation ; modèle de retard scikit-learn suivi dans MLflow, promu seulement s'il bat la référence, réentraîné par Airflow — résultat présenté honnêtement.",
-          "API FastAPI (JWT, WebSocket, cache Redis), alertes voyageurs Node.js / TypeScript (OAuth2 GitHub), console React, application Nuxt (PWA), back-office Django, BI Metabase / Power BI.",
+          "API FastAPI (JWT, WebSocket, cache Redis), alertes voyageurs Node.js / TypeScript (OAuth2 GitHub), console React, application voyageur Nuxt (PWA) avec itinéraires calculés en mémoire (Connection Scan Algorithm, jusqu'à 3 correspondances, ≈ 0,1 s) et classés par fiabilité, back-office Django, BI Metabase / Power BI.",
           "Production : Nginx HTTPS, Prometheus / Grafana, Kubernetes (Kustomize), Terraform AWS, audit de sécurité Nmap et capture réseau, CI GitHub Actions.",
         ],
       },
