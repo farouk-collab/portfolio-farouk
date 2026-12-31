@@ -34,7 +34,7 @@
     "@axe-core/playwright": "^4.14.1",
     "@eslint/js": "^10.0.1",
     "@fontsource/lato": "^5.3.1",
-    "@lhci/cli": "^0.16.1",
+    "@lhci/cli": "^0.18.0",
     "@playwright/test": "^1.65.2",
     "@tailwindcss/vite": "^4.3.5",
     "@types/react": "^19.3.3",
